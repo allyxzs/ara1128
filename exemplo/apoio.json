@@ -1,0 +1,17 @@
+{
+  "startHour": 9,
+  "endHour": 17,
+  "everyMinutes": 60,
+  "breakMinutes": 3,
+  "pattern": [
+    4,
+    2,
+    6
+  ],
+  "environment": {
+    "window": true,
+    "water": true,
+    "chair": true,
+    "quiet": false
+  }
+}
